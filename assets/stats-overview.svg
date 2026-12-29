@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 190" width="440" height="190" role="img" aria-label="GitHub Stats StraiderFranco">
+  <defs><clipPath id="stClip"><rect x="0.75" y="0.75" width="438.5" height="188.5" rx="12"/></clipPath></defs>
+  <g clip-path="url(#stClip)">
   <rect x="0.75" y="0.75" width="438.5" height="188.5" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
   <rect x="0.75" y="0.75" width="438.5" height="3" rx="1.5" fill="#22d3ee" fill-opacity="0.9"/>
 
@@ -34,4 +36,7 @@
   </g>
 
   <text x="22" y="176" fill="#64748b" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="9.5">SYNCED VIA GITHUB API · INCLUYE REPOS PRIVADOS</text>
+
+  </g>
+  <rect x="0.75" y="0.75" width="438.5" height="188.5" rx="12" fill="none" stroke="#1e293b" stroke-width="1.5"/>
 </svg>

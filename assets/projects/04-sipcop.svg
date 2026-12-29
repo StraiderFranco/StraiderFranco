@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 214" width="432" height="214" role="img" aria-label="MUNISATEL — SIPCOP Mobile">
+  <defs><clipPath id="projClip"><rect x="0.75" y="0.75" width="430.5" height="212.5" rx="12"/></clipPath></defs>
+  <g clip-path="url(#projClip)">
   <rect x="0.75" y="0.75" width="430.5" height="212.5" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
   <rect x="0.75" y="0.75" width="430.5" height="3" rx="1.5" fill="#22d3ee" fill-opacity="0.85"/>
 
@@ -36,4 +38,7 @@
   <rect x="20" y="176" width="392" height="6" rx="3" fill="#1e293b"/><rect x="20.0" y="176" width="372.4" height="6" rx="2" fill="#00b4ab"/><rect x="392.4" y="176" width="19.6" height="6" rx="2" fill="#f34b7d"/>
   <circle cx="24" cy="197" r="3.5" fill="#00b4ab"/><text x="32" y="200.5" fill="#94a3b8" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10">Dart 95%</text><circle cx="98.0" cy="197" r="3.5" fill="#f34b7d"/><text x="106.0" y="200.5" fill="#94a3b8" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10">C++ 5%</text>
   
+
+  </g>
+  <rect x="0.75" y="0.75" width="430.5" height="212.5" rx="12" fill="none" stroke="#1e293b" stroke-width="1.5"/>
 </svg>

@@ -1,7 +1,8 @@
+<a id="top"></a>
 <div align="center">
 
 <!-- 1. BANNER SVG ANIMADO -->
-<img src="./assets/banner.svg" alt="Franco Laura | StraiderFranco" width="100%" />
+<a href="#sobre-mi"><img src="./assets/banner.svg" alt="Franco Laura | StraiderFranco" width="100%" /></a>
 
 <br/><br/>
 
@@ -16,19 +17,19 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/ESTADO-Abierto_a_proyectos_y_colaboracion-10b981?style=flat-square&logo=statuspage&logoColor=white" alt="Estado" />
-<img src="https://img.shields.io/badge/UBICACION-Lima,_Peru-0f172a?style=flat-square&logo=googlemaps&logoColor=22d3ee" alt="Ubicacion" />
-<img src="https://komarev.com/ghpvc/?username=StraiderFranco&label=VISTAS&color=22d3ee&style=flat-square" alt="Vistas del perfil" />
+<a href="#top"><img src="https://img.shields.io/badge/ESTADO-Abierto_a_proyectos_y_colaboracion-10b981?style=flat-square&logo=statuspage&logoColor=white" alt="Estado" /></a>
+<a href="#top"><img src="https://img.shields.io/badge/UBICACION-Lima,_Peru-0f172a?style=flat-square&logo=googlemaps&logoColor=22d3ee" alt="Ubicacion" /></a>
+<a href="#top"><img src="https://komarev.com/ghpvc/?username=StraiderFranco&label=VISTAS&color=22d3ee&style=flat-square" alt="Vistas del perfil" /></a>
 
 </div>
 
 <br/>
-<img src="./assets/divider.svg" width="100%" alt="" />
+<a href="#top"><img src="./assets/divider.svg" width="100%" alt="" /></a>
 <br/>
 
 <!-- 3. BLOQUE DE CODIGO / BIO -->
 <a id="sobre-mi"></a>
-<img src="./assets/headers/about.svg" width="100%" alt="Sobre Mi / About Me" />
+<a href="#sobre-mi"><img src="./assets/headers/about.svg" width="100%" alt="Sobre Mi / About Me" /></a>
 
 ```ts
 const developer = {
@@ -52,12 +53,12 @@ const developer = {
 ```
 
 <br/>
-<img src="./assets/divider.svg" width="100%" alt="" />
+<a href="#top"><img src="./assets/divider.svg" width="100%" alt="" /></a>
 <br/>
 
 <!-- 4. EN QUE TRABAJO & OBJETIVOS -->
 <a id="enfoque"></a>
-<img src="./assets/headers/focus.svg" width="100%" alt="Enfoque y Arquitectura" />
+<a href="#enfoque"><img src="./assets/headers/focus.svg" width="100%" alt="Enfoque y Arquitectura" /></a>
 
 <table width="100%">
   <tr>
@@ -79,12 +80,12 @@ const developer = {
 </table>
 
 <br/>
-<img src="./assets/divider.svg" width="100%" alt="" />
+<a href="#top"><img src="./assets/divider.svg" width="100%" alt="" /></a>
 <br/>
 
 <!-- 5. STACK TECNOLOGICO & LOGOS (OFICIALES FOR-THE-BADGE, AGRUPADO) -->
 <a id="stack"></a>
-<img src="./assets/headers/stack.svg" width="100%" alt="Stack Tecnologico" />
+<a href="#stack"><img src="./assets/headers/stack.svg" width="100%" alt="Stack Tecnologico" /></a>
 
 <div align="center">
 
@@ -92,75 +93,75 @@ const developer = {
 
 **Backend**
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+<a href="#stack"><img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" /></a>
 
 **Frontend**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<a href="#stack"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /></a>
 
 **Mobile**
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+<a href="#stack"><img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" /></a>
 
 **Bases de Datos &amp; Control de Versiones**
 
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<a href="#stack"><img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
 
 <br/>
 
 #### Tecnologias Secundarias &amp; Herramientas
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Swagger](https://img.shields.io/badge/OpenAPI_/_Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<a href="#stack"><img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/OpenAPI_/_Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" /></a>
 
 <br/>
 
 #### Integraciones Peru &amp; Tiempo Real
 
-![SUNAT](https://img.shields.io/badge/SUNAT-Facturacion_Electronica-0f172a?style=flat-square&logo=checkmarx&logoColor=22d3ee)
-![RENIEC](https://img.shields.io/badge/RENIEC-Consulta_DNI-0f172a?style=flat-square&logo=auth0&logoColor=10b981)
-![Yape QR](https://img.shields.io/badge/Yape_QR-Validacion_de_Comprobantes-742284?style=flat-square&logo=contactlesspayment&logoColor=white)
-![GIS GeoJSON](https://img.shields.io/badge/GIS_/_GeoJSON-Geocercas_y_Mapas-0f172a?style=flat-square&logo=leaflet&logoColor=10b981)
-![Realtime](https://img.shields.io/badge/Reverb_WS_/_MQTT-Tiempo_Real-0f172a?style=flat-square&logo=socketdotio&logoColor=22d3ee)
+<a href="#stack"><img src="https://img.shields.io/badge/SUNAT-Facturacion_Electronica-0f172a?style=flat-square&logo=checkmarx&logoColor=22d3ee" alt="SUNAT" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/RENIEC-Consulta_DNI-0f172a?style=flat-square&logo=auth0&logoColor=10b981" alt="RENIEC" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/Yape_QR-Validacion_de_Comprobantes-742284?style=flat-square&logo=contactlesspayment&logoColor=white" alt="Yape QR" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/GIS_/_GeoJSON-Geocercas_y_Mapas-0f172a?style=flat-square&logo=leaflet&logoColor=10b981" alt="GIS GeoJSON" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/Reverb_WS_/_MQTT-Tiempo_Real-0f172a?style=flat-square&logo=socketdotio&logoColor=22d3ee" alt="Realtime" /></a>
 
 </div>
 
 <br/>
-<img src="./assets/divider.svg" width="100%" alt="" />
+<a href="#top"><img src="./assets/divider.svg" width="100%" alt="" /></a>
 <br/>
 
 <!-- 6. PROYECTOS DESTACADOS (TOP 6 EN GRID 2 COLUMNAS + RESTO EN DESPLEGABLE) -->
 <a id="proyectos"></a>
-<img src="./assets/headers/projects.svg" width="100%" alt="Proyectos Destacados" />
+<a href="#proyectos"><img src="./assets/headers/projects.svg" width="100%" alt="Proyectos Destacados" /></a>
 
 <div align="center">
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="./assets/projects/01-parking.svg" width="100%" alt="Parking Municipal (Peru)" />
+      <a href="#proyectos" title="Proyecto privado"><img src="./assets/projects/01-parking.svg" width="100%" alt="Parking Municipal (Peru)" /></a>
     </td>
     <td width="50%" align="center">
       <a href="https://straiderfranco.github.io/pcsistema/" target="_blank">
@@ -170,18 +171,18 @@ const developer = {
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="./assets/projects/03-alerta-ate.svg" width="100%" alt="Alerta Ate — Monitoreo Comunitario" />
+      <a href="#proyectos" title="Proyecto privado"><img src="./assets/projects/03-alerta-ate.svg" width="100%" alt="Alerta Ate — Monitoreo Comunitario" /></a>
     </td>
     <td width="50%" align="center">
-      <img src="./assets/projects/04-sipcop.svg" width="100%" alt="MUNISATEL Conductores — SIPCOP" />
+      <a href="#proyectos" title="Proyecto privado"><img src="./assets/projects/04-sipcop.svg" width="100%" alt="MUNISATEL Conductores — SIPCOP" /></a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="./assets/projects/05-entradape.svg" width="100%" alt="EntradaPE — Ticketing y Eventos" />
+      <a href="#proyectos" title="Proyecto privado"><img src="./assets/projects/05-entradape.svg" width="100%" alt="EntradaPE — Ticketing y Eventos" /></a>
     </td>
     <td width="50%" align="center">
-      <img src="./assets/projects/06-catastro.svg" width="100%" alt="Catastro y Mapa de Riesgo Distrital" />
+      <a href="#proyectos" title="Proyecto privado"><img src="./assets/projects/06-catastro.svg" width="100%" alt="Catastro y Mapa de Riesgo Distrital" /></a>
     </td>
   </tr>
 </table>
@@ -203,12 +204,12 @@ const developer = {
 </details>
 
 <br/>
-<img src="./assets/divider.svg" width="100%" alt="" />
+<a href="#top"><img src="./assets/divider.svg" width="100%" alt="" /></a>
 <br/>
 
 <!-- 7. GALERIA DE PROYECTOS PUBLICOS -->
 <a id="galeria"></a>
-<img src="./assets/headers/gallery.svg" width="100%" alt="Galeria de Proyectos Publicos" />
+<a href="#galeria"><img src="./assets/headers/gallery.svg" width="100%" alt="Galeria de Proyectos Publicos" /></a>
 
 <div align="center">
 
@@ -239,58 +240,59 @@ const developer = {
 </div>
 
 <br/>
-<img src="./assets/divider.svg" width="100%" alt="" />
+<a href="#top"><img src="./assets/divider.svg" width="100%" alt="" /></a>
 <br/>
 
 <!-- 8. ESTADISTICAS DE GITHUB -->
 <a id="stats"></a>
-<img src="./assets/headers/stats.svg" width="100%" alt="Estadisticas de GitHub" />
+<a href="#stats"><img src="./assets/headers/stats.svg" width="100%" alt="Estadisticas de GitHub" /></a>
 
 <div align="center">
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="./assets/stats-overview.svg" width="100%" alt="GitHub Stats StraiderFranco" />
+      <a href="#stats"><img src="./assets/stats-overview.svg" width="100%" alt="GitHub Stats StraiderFranco" /></a>
     </td>
     <td width="50%" align="center">
-      <img src="./assets/top-langs.svg" width="100%" alt="Top Languages StraiderFranco" />
+      <a href="#stats"><img src="./assets/top-langs.svg" width="100%" alt="Top Languages StraiderFranco" /></a>
     </td>
   </tr>
 </table>
 
 <p>
-  <img src="https://streak-stats.demolab.com?user=StraiderFranco&hide_border=true&background=070b14&stroke=1e293b&ring=22d3ee&fire=10b981&currStreakLabel=22d3ee&sideLabels=f1f5f9&currStreakNum=f1f5f9&sideNums=f1f5f9&dates=94a3b8" alt="GitHub Streak" />
+  <a href="#stats"><img src="https://streak-stats.demolab.com?user=StraiderFranco&hide_border=true&background=070b14&stroke=1e293b&ring=22d3ee&fire=10b981&currStreakLabel=22d3ee&sideLabels=f1f5f9&currStreakNum=f1f5f9&sideNums=f1f5f9&dates=94a3b8" alt="GitHub Streak" /></a>
 </p>
 
 <p>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=StraiderFranco&bg_color=070b14&color=94a3b8&line=22d3ee&point=10b981&area=true&area_color=10b981&hide_border=true&title_color=f1f5f9" alt="Activity Graph" />
+  <a href="#stats"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=StraiderFranco&bg_color=070b14&color=94a3b8&line=22d3ee&point=10b981&area=true&area_color=10b981&hide_border=true&title_color=f1f5f9" alt="Activity Graph" /></a>
 </p>
 
 </div>
 
 <br/>
-<img src="./assets/divider.svg" width="100%" alt="" />
+<a href="#top"><img src="./assets/divider.svg" width="100%" alt="" /></a>
 <br/>
 
 <!-- 9. SERPIENTE DE CONTRIBUCIONES (GITHUB ACTIONS) -->
-<img src="./assets/headers/snake.svg" width="100%" alt="Contribuciones" />
+<a href="#contribuciones"><img src="./assets/headers/snake.svg" width="100%" alt="Contribuciones" /></a>
 
 <div align="center">
-  <picture>
+  <a id="contribuciones"></a>
+  <a href="#contribuciones"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StraiderFranco/StraiderFranco/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/StraiderFranco/StraiderFranco/output/github-contribution-grid-snake.svg" />
     <img alt="Animacion de contribuciones de GitHub" src="https://raw.githubusercontent.com/StraiderFranco/StraiderFranco/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
+  </picture></a>
 </div>
 
 <br/>
-<img src="./assets/divider.svg" width="100%" alt="" />
+<a href="#top"><img src="./assets/divider.svg" width="100%" alt="" /></a>
 <br/>
 
 <!-- 10. CONTACTO & REDES -->
 <a id="contacto"></a>
-<img src="./assets/headers/contact.svg" width="100%" alt="Contacto y Redes" />
+<a href="#contacto"><img src="./assets/headers/contact.svg" width="100%" alt="Contacto y Redes" /></a>
 
 <div align="center">
 
@@ -310,5 +312,5 @@ const developer = {
 
 <!-- 11. FOOTER / FRASE DEV -->
 <div align="center">
-  <img src="./assets/quote.svg" width="100%" alt="Arquitectura limpia, tiempo real y software que resuelve problemas reales." />
+  <a href="#top"><img src="./assets/quote.svg" width="100%" alt="Arquitectura limpia, tiempo real y software que resuelve problemas reales." /></a>
 </div>

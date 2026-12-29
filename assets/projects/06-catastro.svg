@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 214" width="432" height="214" role="img" aria-label="Catastro &amp; Mapa de Riesgo">
+  <defs><clipPath id="projClip"><rect x="0.75" y="0.75" width="430.5" height="212.5" rx="12"/></clipPath></defs>
+  <g clip-path="url(#projClip)">
   <rect x="0.75" y="0.75" width="430.5" height="212.5" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
   <rect x="0.75" y="0.75" width="430.5" height="3" rx="1.5" fill="#22d3ee" fill-opacity="0.85"/>
 
@@ -36,4 +38,7 @@
   <rect x="20" y="176" width="392" height="6" rx="3" fill="#1e293b"/><rect x="20.0" y="176" width="202.2" height="6" rx="2" fill="#00b4ab"/><rect x="222.2" y="176" width="111.4" height="6" rx="2" fill="#e34c26"/><rect x="333.6" y="176" width="78.4" height="6" rx="2" fill="#f1e05a"/>
   <circle cx="24" cy="197" r="3.5" fill="#00b4ab"/><text x="32" y="200.5" fill="#94a3b8" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10">Dart 49%</text><circle cx="98.0" cy="197" r="3.5" fill="#e34c26"/><text x="106.0" y="200.5" fill="#94a3b8" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10">HTML 27%</text><circle cx="172.0" cy="197" r="3.5" fill="#f1e05a"/><text x="180.0" y="200.5" fill="#94a3b8" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10">JS 19%</text>
   
+
+  </g>
+  <rect x="0.75" y="0.75" width="430.5" height="212.5" rx="12" fill="none" stroke="#1e293b" stroke-width="1.5"/>
 </svg>
