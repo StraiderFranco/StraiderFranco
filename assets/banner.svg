@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Franco Laura | StraiderFranco">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="55%" stop-color="#0b1324"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.20"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.22"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#22d3ee" fill-opacity="0.14"/>
+    </pattern>
+    <clipPath id="clipCard">
+      <rect width="900" height="260" rx="16"/>
+    </clipPath>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#clipCard)">
+    <rect width="900" height="260" fill="url(#bgGrad)"/>
+    <rect width="900" height="260" fill="url(#dots)"/>
+
+    <!-- Subtle radial glow orbs -->
+    <circle cx="170" cy="80" r="140" fill="#22d3ee" fill-opacity="0.08"/>
+    <circle cx="750" cy="110" r="160" fill="#10b981" fill-opacity="0.07"/>
+
+    <!-- Top glowing border -->
+    <rect x="0" y="0" width="900" height="3" fill="url(#accentGrad)">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Animated waves -->
+    <path fill="url(#wave1)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="
+          M0,192 C180,152 340,224 540,186 C710,154 810,198 900,174 L900,260 L0,260 Z;
+          M0,176 C200,218 360,150 560,192 C730,222 820,162 900,188 L900,260 L0,260 Z;
+          M0,192 C180,152 340,224 540,186 C710,154 810,198 900,174 L900,260 L0,260 Z
+        "/>
+    </path>
+    <path fill="url(#wave2)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="
+          M0,212 C210,182 390,236 620,204 C760,184 840,214 900,198 L900,260 L0,260 Z;
+          M0,202 C190,234 410,182 640,216 C780,232 840,192 900,210 L900,260 L0,260 Z;
+          M0,212 C210,182 390,236 620,204 C760,184 840,214 900,198 L900,260 L0,260 Z
+        "/>
+    </path>
+
+    <!-- Terminal prompt pill -->
+    <g transform="translate(268, 28)">
+      <rect width="364" height="30" rx="15" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+      <circle cx="18" cy="15" r="4" fill="#10b981" filter="url(#glow)">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="19.5" fill="#94a3b8" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5">~/straiderfranco $ whoami --stack</text>
+      <rect x="292" y="9" width="7" height="12" rx="1" fill="#22d3ee">
+        <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Main heading -->
+    <text x="450" y="114" text-anchor="middle" fill="#f1f5f9" font-family="Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Franco Laura <tspan fill="#22d3ee">|</tspan> StraiderFranco</text>
+
+    <!-- Subtitle -->
+    <text x="450" y="150" text-anchor="middle" fill="url(#accentGrad)" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="17" font-weight="600" letter-spacing="0.3">Full-Stack · Mobile · GIS · Real-Time Systems</text>
+
+    <!-- Micro status line (vector dot + text, no emoji) -->
+    <g transform="translate(450, 182)">
+      <text text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5">
+        <tspan fill="#10b981">[ONLINE]</tspan>  Lima, Peru  ·  Laravel · Next.js · Flutter · SQL Server · Reverb WS
+      </text>
+    </g>
+
+    <!-- Bottom corner telemetry tags -->
+    <text x="26" y="242" fill="#cbd5e1" fill-opacity="0.72" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11">SYS: MUNICIPAL · GIS · REALTIME</text>
+    <text x="874" y="242" text-anchor="end" fill="#cbd5e1" fill-opacity="0.72" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11">BUILD: 2026 · 813+ CONTRIBUTIONS</text>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="258.5" rx="15.5" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 52" width="900" height="52" role="img" aria-label="CONTACTO &amp; REDES / LET'S CONNECT">
+  <rect x="0.75" y="0.75" width="898.5" height="50.5" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="5" height="50.5" rx="2.5" fill="#10b981"/>
+  <g transform="translate(22, 14)" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+  </g>
+  <text x="58" y="31.5" fill="#f1f5f9" font-family="Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="800" letter-spacing="0.6">CONTACTO &amp; REDES</text>
+  <text x="876" y="31" text-anchor="end" fill="#94a3b8" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11.5" letter-spacing="1.2">// LET'S CONNECT</text>
+  <circle cx="888" cy="10" r="2.5" fill="#10b981">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
