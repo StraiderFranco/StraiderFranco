@@ -124,7 +124,7 @@ const developer = {
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
@@ -248,10 +248,16 @@ const developer = {
 
 <div align="center">
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=StraiderFranco&show_icons=true&hide_border=true&include_all_commits=true&bg_color=070b14&title_color=22d3ee&icon_color=10b981&text_color=f1f5f9&ring_color=22d3ee" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=StraiderFranco&layout=compact&hide_border=true&bg_color=070b14&title_color=22d3ee&text_color=f1f5f9" alt="Top Languages" />
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./assets/stats-overview.svg" width="100%" alt="GitHub Stats StraiderFranco" />
+    </td>
+    <td width="50%" align="center">
+      <img src="./assets/top-langs.svg" width="100%" alt="Top Languages StraiderFranco" />
+    </td>
+  </tr>
+</table>
 
 <p>
   <img src="https://streak-stats.demolab.com?user=StraiderFranco&hide_border=true&background=070b14&stroke=1e293b&ring=22d3ee&fire=10b981&currStreakLabel=22d3ee&sideLabels=f1f5f9&currStreakNum=f1f5f9&sideNums=f1f5f9&dates=94a3b8" alt="GitHub Streak" />
